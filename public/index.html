@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Barça Culer Quiz</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="crest">FCB</div><p class="eyebrow">MORE THAN A CLUB</p><h1>THE <span>BARÇA</span><br>CULER QUIZ</h1><p class="sub">How well do you know the Blaugrana?</p></header>
+<main>
+<div class="notice">This quiz uses approximate city-level visit analytics. Your GPS location is not accessed, and your IP address is not displayed or stored in this quiz.</div>
+<section id="intro" class="panel"><h2>Ready, Culer?</h2><p>20 questions. One club. Prove your Barça knowledge.</p><input id="nickname" maxlength="24" placeholder="Your nickname (optional)"><button id="start">KICK OFF</button></section>
+<section id="quiz" class="panel hidden"><div class="topline"><span id="counter">QUESTION 1/20</span><span id="score">SCORE: 0</span></div><div class="bar"><i id="progress"></i></div><h2 id="question"></h2><div id="answers"></div><p id="feedback"></p><button id="next" class="hidden">NEXT QUESTION</button></section>
+<section id="result" class="panel hidden"><p class="eyebrow">FULL TIME</p><h2 id="rank"></h2><p id="final"></p><button onclick="location.reload()">PLAY AGAIN</button></section>
+</main><footer>VISCA EL BARÇA 🔵🔴</footer><script src="quiz.js"></script>
+</body></html>
